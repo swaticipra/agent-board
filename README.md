@@ -23,8 +23,11 @@ Status: early version (v0.1). Feedback welcome!
 ## Tools
 
 `add_task(name)` --> Put a new task on the board
+
 `list_tasks()` --> See every task and who has it (or `free`)
+
 `claim_task(task, agent)` --> Take a task if nobody has it → `yours`, or if someone has it -> `taken` or `no such task` 
+
 `release_task(task, agent)` -->  Give a task back (only the owner can do this)
 
 
