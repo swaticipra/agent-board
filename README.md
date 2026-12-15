@@ -29,8 +29,11 @@ You need uv and any MCP-compatible app.
 bash
 
 git clone https://github.com/swaticipra/agent-board.git
+
 cd agent-board
+
 uv sync
+
 uv run test_board.py                                                    # should print: All tests passed.
 
 
