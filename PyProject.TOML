@@ -1,0 +1,7 @@
+[project]
+name = "agent-board"
+version = "0.1.0"
+description = "A tiny MCP server where AI coding agents claim tasks so they don't duplicate work"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp>=2"]
