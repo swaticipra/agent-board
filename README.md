@@ -14,6 +14,11 @@ It works with any MCP client that can run a local (stdio) server: Claude Code, C
 
 Status: early version (v0.1). Feedback welcome!
 
+## How it Works
+
+![Agent Board: how two agents share tasks](./assets/demo.gif)
+
+
 
 ## Tools
 
